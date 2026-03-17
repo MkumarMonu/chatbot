@@ -1,0 +1,30 @@
+# Node modules
+node_modules/
+
+# Environment variables (IMPORTANT 🔐)
+.env
+
+# Logs
+logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build folders
+dist/
+build/
+
+# Vite
+client/node_modules/
+client/dist/
+
+# Server specific
+server/node_modules/
+
+# VS Code
+.vscode/
+
+# Optional: package-lock (if you don’t want it)
+# package-lock.json
